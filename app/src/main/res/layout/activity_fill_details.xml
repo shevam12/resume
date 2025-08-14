@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/scrollView"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7F7F7">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <!-- Section: Personal Details -->
+        <TextView
+            android:text="Personal Details"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etFullName"
+            android:hint="Full Name"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etEmail"
+            android:hint="Email"
+            android:inputType="textEmailAddress"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etPhone"
+            android:hint="Phone"
+            android:inputType="phone"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etAddress"
+            android:hint="Address"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etLinkedin"
+            android:hint="LinkedIn Profile (optional)"
+            android:inputType="textUri"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Section: Education -->
+        <TextView
+            android:text="Education"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etDegree"
+            android:hint="Degree (e.g., BTech)"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etInstitute"
+            android:hint="Institute"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etBoard"
+            android:hint="Board/University"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etYear"
+            android:hint="Year of Passing"
+            android:inputType="number"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etPercentage"
+            android:hint="Percentage/CGPA"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Section: Work Experience -->
+        <TextView
+            android:text="Work Experience"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etCompany"
+            android:hint="Company"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etPosition"
+            android:hint="Position"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etDuration"
+            android:hint="Duration (e.g., Jun 2021 - May 2023)"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etWorkDesc"
+            android:hint="Work Description"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Section: Projects -->
+        <TextView
+            android:text="Projects"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etProjectTitle"
+            android:hint="Project Title"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etProjectDesc"
+            android:hint="Project Description"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/etProjectTech"
+            android:hint="Technologies Used (comma separated)"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Section: Skills -->
+        <TextView
+            android:text="Skills"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etSkills"
+            android:hint="Skills (comma separated)"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- Section: Profile Summary -->
+        <TextView
+            android:text="Profile Summary"
+            android:textStyle="bold"
+            android:textSize="17sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="6dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/etSummary"
+            android:hint="Short Summary / About You"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:background="@drawable/bg_edittext_rounded"
+            android:paddingStart="16dp"
+            android:layout_marginBottom="18dp" />
+
+        <!-- Save/Preview Button -->
+        <Button
+            android:id="@+id/btnSave"
+            android:text="Save &amp; Preview"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:backgroundTint="#0B57D0"
+            android:textColor="#fff"
+            android:textStyle="bold"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="22dp"/>
+    </LinearLayout>
+</ScrollView>

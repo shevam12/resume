@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/templateScroll"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#FFFFFF"
+    android:padding="18dp">
+
+    <LinearLayout
+        android:id="@+id/containerClassic"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Name and contact -->
+        <TextView
+            android:id="@+id/txtFullName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Full Name"
+            android:textStyle="bold"
+            android:textSize="24sp"
+            android:textColor="#222"
+            android:gravity="center"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtEmail"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="email@example.com"
+            android:textSize="14sp"
+            android:textColor="#444"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal" />
+
+        <TextView
+            android:id="@+id/txtPhone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="+91-9000000000"
+            android:textSize="14sp"
+            android:textColor="#444"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal" />
+
+        <TextView
+            android:id="@+id/txtAddress"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Address"
+            android:textSize="14sp"
+            android:textColor="#444"
+            android:gravity="center"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="10dp" />
+
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="#E0E0E0"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="10dp" />
+
+        <!-- Profile Summary -->
+        <TextView
+            android:id="@+id/lblSummary"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Profile Summary"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#0B57D0"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/txtSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Short summary about candidate..."
+            android:textSize="14sp"
+            android:textColor="#333"
+            android:layout_marginBottom="8dp" />
+
+        <!-- Education -->
+        <TextView
+            android:id="@+id/lblEducation"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Education"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="2dp" />
+
+
+        <LinearLayout
+            android:id="@+id/layoutEducation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <!-- Dynamically add items from ResumeRenderer -->
+            <TextView
+                android:id="@+id/txtEducationSample"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="B.Tech, CSE - AKTU, 2024, 75%"
+                android:textSize="14sp"
+                android:textColor="#333"
+                android:layout_marginBottom="2dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Work Experience -->
+        <TextView
+            android:id="@+id/lblWork"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Work Experience"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="2dp" />
+
+        <LinearLayout
+            android:id="@+id/layoutWork"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <!-- Dynamically add work items -->
+            <TextView
+                android:id="@+id/txtWorkSample"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Android Developer, Sensibol Audio Tech, 2023-2025\n• Developed music app for 2M users"
+                android:textSize="14sp"
+                android:textColor="#333"
+                android:layout_marginBottom="2dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Projects -->
+        <TextView
+            android:id="@+id/lblProjects"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Projects"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="2dp" />
+
+        <LinearLayout
+            android:id="@+id/layoutProjects"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+            <!-- Dynamically add project items -->
+            <TextView
+                android:id="@+id/txtProjectSample"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Resume Builder App\nTech: Kotlin, Firebase\nDescription: Built offline/online resume generator"
+                android:textSize="14sp"
+                android:textColor="#333"
+                android:layout_marginBottom="2dp"
+                android:visibility="gone"/>
+        </LinearLayout>
+
+        <!-- Skills -->
+        <TextView
+            android:id="@+id/lblSkills"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Skills"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:textColor="#0B57D0"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="2dp" />
+
+        <TextView
+            android:id="@+id/txtSkills"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Kotlin, Java, Firebase, Android"
+            android:textSize="14sp"
+            android:textColor="#333"
+            android:layout_marginBottom="20dp" />
+
+    </LinearLayout>
+</ScrollView>
